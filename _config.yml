@@ -219,8 +219,6 @@ exclude:
   - package*.json
 include:
   - ads.txt
-  - _includes
-
 
 jekyll-archives:
   enabled: [categories, tags]
