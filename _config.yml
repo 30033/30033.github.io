@@ -217,6 +217,9 @@ exclude:
   - LICENSE
   - "*.config.js"
   - package*.json
+include:
+  - ads.txt
+
 
 jekyll-archives:
   enabled: [categories, tags]
